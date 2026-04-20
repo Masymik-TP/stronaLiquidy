@@ -1,0 +1,80 @@
+html {
+    background-color: #433E3F;
+    overflow-x: hidden;
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1vh;
+}
+
+.menu {
+    grid-column: span 2;
+    margin-top: 10px;
+    margin-left: 5px;
+    width: 30px;
+    height: 50px;
+}
+
+.menu:hover {
+    cursor: pointer;
+}
+
+.bar {
+    width: 34px;
+    height: 5px;
+    background-color: #707078;
+    border: 1px solid black;
+    margin-left: 2px;
+}
+
+.b2,
+.b3 {
+    margin-top: 3px;
+}
+
+.container {
+    display: block;
+    color: #F1F7ED;
+    background-color: #707078;
+    border: 1px solid black;
+    border-radius: 20px;
+}
+
+.title {
+    text-align: center;
+}
+
+.c1 {
+    grid-row: span 3;
+    height: 83.3vh;
+}
+
+.c2,
+.c3 {
+    height: 41vh;
+}
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+
+    .menu {
+        grid-column: span 1;
+    }
+
+    .c1 {
+        grid-row: span 1;
+        height: 60vh;
+    }
+
+    .c2,
+    .c3 {
+        height: 30vh;
+    }
+}

@@ -1,4 +1,5 @@
 let table = document.querySelector(".tableCennik");
+
 let ceny = [7, 23, 40, 8, 25, 42, 10, 27, 45, 12, 35, 60];
 let licznikCeny = 0;
 let pojemnosci = ["10ml", "30ml", "60ml"];

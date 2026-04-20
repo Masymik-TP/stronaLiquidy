@@ -27,15 +27,9 @@
     </div>
     <div class="container c3">
         <div class="title"><h1>Twoje konto</h1></div>
-        <button class="buttonLogowanie sprzedaz">Sprzedaż</button>
-        <div class="body">
-            Sprzedane:
-            <table class="tableSprzedaz"></table>
-        </div>
+        <button class="buttonLogowanie">Sprzedaż</button>
         <button class="buttonLogowanie">Zaloguj się</button>
-        <button class="buttonLogowanie">Wyloguj się</button>
         <button class="buttonLogowanie">Statystyki</button>
-        
     </div>
 
     <script src="./getFlavors.js"></script>

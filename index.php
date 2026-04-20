@@ -10,27 +10,35 @@
     <title>Liquidsy</title>
 </head>
 <body>
-    <div class="menu">
-        <div class="bar"></div>
-        <div class="bar b2"></div>
-        <div class="bar b3"></div>
-    </div>
-
     <div class="container c1">
-        <div class="title"><h1>Smaki</h1></div>
-       
+        <div class="title"><h1>Cennik</h1></div>
+        <div class="body">   
+            <table class="tableCennik"></table>
+        </div>
     </div>
     <div class="container c2">
         <div class="title"><h1>Sprawdź dostępność</h1></div>
-
-        Wybierz smak:
-        <select class="selectFlavor">
-        </select>
+        <div class="body">
+            Wybierz smak:
+            <select class="selectFlavor">
+            </select>
+            <button>Sprawdź</button>
+        </div>
     </div>
     <div class="container c3">
         <div class="title"><h1>Twoje konto</h1></div>
+        <button class="buttonLogowanie sprzedaz">Sprzedaż</button>
+        <div class="body">
+            Sprzedane:
+            <table class="tableSprzedaz"></table>
+        </div>
+        <button class="buttonLogowanie">Zaloguj się</button>
+        <button class="buttonLogowanie">Wyloguj się</button>
+        <button class="buttonLogowanie">Statystyki</button>
+        
     </div>
 
     <script src="./getFlavors.js"></script>
+    <script src="./createTable.js"></script>
 </body>
 </html>

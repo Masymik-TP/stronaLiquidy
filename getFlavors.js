@@ -1,12 +1,12 @@
 let select = document.querySelector(".selectFlavor");
-let option = document.createElement("option");
 
 fetch('./src/getFlavors.php')
-    .then(res => res.text())
+    .then(res => res.json())
     .then(data => {
-        data = data.replaceAll("\"", "");
-        data = data.replaceAll("[", "");
-        data = data.replaceAll("]", "");
-        option.innerHTML = data;
-        select.appendChild(option);
+        data.forEach(flavor => {
+            let option = document.createElement("option");
+            option.textContent = flavor;
+            option.value = flavor;
+            select.appendChild(option);
+        });
     });

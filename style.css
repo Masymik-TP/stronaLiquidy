@@ -42,6 +42,19 @@ h6 {
     transition: transform 0.2s ease;
 }
 
+.container {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeSlideIn 0.6s ease forwards;
+}
+
+@keyframes fadeSlideIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
 .container:hover {
     transform: translateY(-2px);
 }
@@ -52,7 +65,8 @@ h6 {
 }
 
 .c2,
-.c3 {
+.c3,
+.c4 {
     min-height: 100px;
 }
 
@@ -88,29 +102,6 @@ table {
 .normalCell:hover {
     background-color: #433E3F;
     transform: scale(1.02);
-}
-
-@media (max-width: 768px) {
-    body {
-        grid-template-columns: 1fr;
-        padding: 12px;
-        gap: 12px;
-    }
-
-    .c1 {
-        min-height: 200px;
-        max-width: 100%;
-    }
-
-    .c2,
-    .c3 {
-        min-height: 100px;
-    }
-
-    .container {
-        padding-top: -20px;
-        padding: 14px;
-    }
 }
 
 select {
@@ -200,4 +191,57 @@ button {
 
 .c3 .body {
     margin-bottom: 15px;
+}
+
+.buttonUkryj {
+    display: none;
+}
+
+.tableSprzedaz {
+    margin-top: 15px;
+}
+
+.zapiszStan {
+    margin-top: 20px !important;
+}
+
+.containerKonto {
+    margin-top: 10px !important;
+}
+
+.anim-hidden {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.98);
+    transition: all 0.3s ease;
+    pointer-events: none;
+}
+
+.anim-show {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    pointer-events: auto;
+}
+
+@media (max-width: 768px) {
+    body {
+        grid-template-columns: 1fr;
+        padding: 12px;
+        gap: 12px;
+    }
+
+    .c1 {
+        min-height: 200px;
+        max-width: 100%;
+    }
+
+    .c2,
+    .c3,
+    .c4 {
+        min-height: 100px;
+    }
+
+    .container {
+        padding-top: -20px;
+        padding: 14px;
+    }
 }

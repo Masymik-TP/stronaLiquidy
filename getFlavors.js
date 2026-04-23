@@ -1,4 +1,4 @@
-let select = document.querySelector(".selectFlavor");
+let select = document.querySelectorAll(".selectFlavor");
 
 fetch('./src/getFlavors.php')
     .then(res => res.json())
@@ -7,6 +7,7 @@ fetch('./src/getFlavors.php')
             let option = document.createElement("option");
             option.textContent = flavor;
             option.value = flavor;
-            select.appendChild(option);
+            select[0].appendChild(option);
+            select[1].appendChild(option.cloneNode(true));
         });
     });
